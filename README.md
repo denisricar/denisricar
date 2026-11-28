@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Yordenis Ricardo Rodríguez 👋
 
-<!--
-**denisricar/denisricar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 *Computer Engineer | Backend Developer in Progress*
 
-Here are some ideas to get you started:
+Computer Engineer with a background in software development and a passion for technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently refreshing and expanding my programming skills, focusing on Java, Spring Boot, databases and backend development.
+
+## 🛠️ Technologies & Tools
+
+    Java
+    Spring Boot
+    SQL
+    PostgreSQL
+    Git & GitHub
+    REST APIs
+
+
+## 🌱 Currently Learning
+
+    Java
+    Spring Boot
+    Backend development
+    REST API development
+    Database management
+
+
+## 🎯 Goals
+
+    Build real-world software projects
+    Develop backend applications
+    Improve my programming skills
+    Grow professionally as a software developer
+
+
+## 🤝 Connect with me
+
+    LinkedIn: [My LinkedIn](YOUR_LINKEDIN_LINK)
+
+-
